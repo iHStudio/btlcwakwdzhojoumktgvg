@@ -1,14 +1,14 @@
 {
   "success": true,
   "enabled": true,
-  "updatedAt": "2026-12-16T22:37:28.955Z",
+  "updatedAt": "2026-12-16T22:37:52.565Z",
   "players": [
     {
       "name": "iH_Gaminhs",
       "discordId": "1370124574519459956"
     },
     {
-      "name": "Rengix",
+      "name": "rengix",
       "discordId": "1363221402215256064"
     }
   ]
