@@ -1,7 +1,7 @@
 {
   "success": true,
   "enabled": true,
-  "updatedAt": "2026-12-16T22:37:52.565Z",
+  "updatedAt": "2026-12-28T23:33:55.599Z",
   "players": [
     {
       "name": "iH_Gaminhs",
@@ -10,6 +10,10 @@
     {
       "name": "rengix",
       "discordId": "1363221402215256064"
+    },
+    {
+      "name": "drenoxz",
+      "discordId": "1529639328500682903"
     }
   ]
 }
