@@ -1,6 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/iHStudio/btlcwakwdzhojoumktgvg/releases/download/1.0.3/modpack.zip",
-  "sha256": "5e7e74fb43fc88263735ea78cf869d0cb56ea626a7bdad88a834305458fb563e",
-  "size": 359633055
+  "version": "1.1.0",
+  "url": "https://github.com/iHStudio/btlcwakwdzhojoumktgvg/releases/download/1.1.0/modpack.ihpack",
+  "sha256": "af576086a01cfd854c8ff8d0c005711af55c17083bd179504105e44f599b4dc3",
+  "size": 458381516,
+  "encrypted": true
 }
